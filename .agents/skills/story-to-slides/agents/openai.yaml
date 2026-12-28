@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story to Slides"
+  short_description: "Turn source material into editable presentations"
+  default_prompt: "Use $story-to-slides to turn my source document into a presentation for my audience."
